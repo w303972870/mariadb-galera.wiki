@@ -1,0 +1,1 @@
+该版本是mariadb源码编译安装组建比较全的一个版本，专门为了使用xtrabackup集群而出现的，已经内置了sphinx、MariaDB-Galera和xtrabackup等,该镜像比较大，找时间再进行精简
